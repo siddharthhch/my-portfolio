@@ -1,174 +1,155 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>My Portfolio</title>
-
-<style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: Arial, sans-serif;
-}
-
-body {
-  background: #0f172a;
-  color: white;
-  line-height: 1.7;
-}
-
-header {
-  background: #1e293b;
-  padding: 20px;
-  text-align: center;
-}
-
-header h1 {
-  color: #38bdf8;
-}
-
-nav {
-  margin-top: 12px;
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
-  margin: 8px;
-  display: inline-block;
-}
-
-section {
-  padding: 45px 20px;
-  max-width: 900px;
-  margin: auto;
-}
-
-.hero {
-  text-align: center;
-  padding-top: 80px;
-  padding-bottom: 80px;
-}
-
-.hero h2 {
-  font-size: 32px;
-  color: #38bdf8;
-}
-
-.hero p {
-  margin: 15px 0;
-}
-
-h2 {
-  color: #38bdf8;
-  margin-bottom: 15px;
-}
-
-.card {
-  background: #1e293b;
-  padding: 20px;
-  margin: 15px 0;
-  border-radius: 12px;
-}
-
-.btn {
-  display: inline-block;
-  background: #38bdf8;
-  color: #0f172a;
-  padding: 10px 22px;
-  border-radius: 8px;
-  text-decoration: none;
-  margin-top: 15px;
-  font-weight: bold;
-}
-
-footer {
-  text-align: center;
-  padding: 20px;
-  background: #1e293b;
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio and CV of Siddharth Choudhary, MBA candidate aspiring to build a career in sales and marketing.">
+  <title>Siddharth Choudhary | Portfolio CV</title>
+  <style>
+    :root{--bg:#f4f6fa;--ink:#172033;--muted:#5e687b;--blue:#174ea6;--blue2:#e8f0ff;--card:#fff;--line:#dce3ef}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+    a{color:var(--blue);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .topbar{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+    .nav{max-width:1080px;margin:auto;padding:14px 24px;display:flex;justify-content:space-between;align-items:center;gap:18px}
+    .brand{font-weight:800;letter-spacing:.02em;color:var(--ink)}
+    nav{display:flex;gap:18px;flex-wrap:wrap}
+    nav a{font-size:.92rem;color:var(--muted);font-weight:600}
+    .wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+    .hero{padding:76px 0 56px;background:linear-gradient(135deg,#eaf1ff 0%,#f8faff 58%,#fff 100%);border-bottom:1px solid var(--line)}
+    .eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;font-weight:800;color:var(--blue)}
+    h1{font-size:clamp(2.4rem,6vw,4.3rem);line-height:1.08;letter-spacing:-.04em;margin:12px 0}
+    .headline{font-size:clamp(1.1rem,2.4vw,1.45rem);font-weight:700;color:#3c4960}
+    .intro{max-width:720px;color:var(--muted);font-size:1.05rem;margin:18px 0 24px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-block;padding:11px 18px;border-radius:9px;background:var(--blue);color:#fff;font-weight:700}
+    .btn.secondary{background:#fff;color:var(--blue);border:1px solid #c8d7f4}
+    section{padding:48px 0;scroll-margin-top:75px}
+    .section-head{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+    .section-head h2{font-size:1.55rem;letter-spacing:-.02em}
+    .section-head:after{content:"";height:1px;background:var(--line);flex:1}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:0 5px 18px rgba(22,40,75,.035)}
+    .card h3{font-size:1.08rem;margin-bottom:5px}
+    .meta{color:var(--muted);font-size:.92rem;margin-bottom:10px}
+    .card p,.card li{color:#4d596d}
+    ul{padding-left:19px}
+    li+li{margin-top:7px}
+    .chips{display:flex;gap:9px;flex-wrap:wrap}
+    .chip{padding:7px 11px;border-radius:99px;background:var(--blue2);color:#244d8e;font-size:.9rem;font-weight:700}
+    .timeline{display:grid;gap:14px}
+    .project{border-left:3px solid var(--blue);padding-left:18px}
+    .contact-card{display:flex;gap:14px;flex-wrap:wrap}
+    .contact-card a{overflow-wrap:anywhere}
+    footer{text-align:center;color:var(--muted);padding:24px;border-top:1px solid var(--line);font-size:.9rem}
+    @media(max-width:650px){.nav{align-items:flex-start;flex-direction:column}.hero{padding:52px 0 40px}.grid{grid-template-columns:1fr}section{padding:36px 0}nav{gap:12px}}
+    @media print{.topbar,.actions{display:none}.hero{padding:25px 0}.card{box-shadow:none;break-inside:avoid}body{background:#fff}section{padding:22px 0}}
+  </style>
 </head>
-
 <body>
+  <header class="topbar">
+    <div class="nav">
+      <a class="brand" href="#home">Siddharth Choudhary</a>
+      <nav aria-label="Main navigation">
+        <a href="#about">Profile</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-<header>
-  <h1>MY PORTFOLIO</h1>
-  <nav>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#education">Education</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap">
+        <p class="eyebrow">Portfolio &amp; Curriculum Vitae</p>
+        <h1>Siddharth<br>Choudhary</h1>
+        <p class="headline">MBA Candidate | Aspiring Sales &amp; Marketing Professional</p>
+        <p class="intro">MBA candidate at Mittal School of Business, Lovely Professional University, with a B.Sc. (Hons.) in Agriculture. Interested in brand development, customer engagement and business growth, with hands-on experience building a student-led tea brand and generating sales.</p>
+        <div class="actions">
+          <a class="btn" href="mailto:siddharthchoudhary247@gmail.com">Contact Me</a>
+          <a class="btn secondary" href="https://www.linkedin.com/in/siddharth-choudhary-19645442a" target="_blank" rel="noopener">LinkedIn Profile ↗</a>
+        </div>
+      </div>
+    </section>
 
-<section class="hero">
-  <h2>Hello, I'm Your Name 👋</h2>
-  <p>Student | Fresher | Aspiring Professional</p>
-  <p>Welcome to my personal portfolio website!</p>
-  <a href="#about" class="btn">Explore My Portfolio</a>
-</section>
+    <div class="wrap">
+      <section id="about">
+        <div class="section-head"><h2>Professional Profile</h2></div>
+        <div class="card">
+          <p>I combine an agriculture background with business management studies and a growing interest in sales and marketing. My experience includes engaging with customers and farmers, supporting brand promotion, tracking sales performance and communicating practical information clearly. I am eager to contribute communication, analytical and business development skills to a growth-focused team.</p>
+        </div>
+      </section>
 
-<section id="about">
-  <h2>About Me</h2>
-  <div class="card">
-    <p>
-      I am a passionate student and fresher who is eager
-      to learn new technologies and develop professional
-      skills. I enjoy solving problems and working on
-      creative projects. I am looking for opportunities
-      to learn, grow and start my career.
-    </p>
-  </div>
-</section>
+      <section id="skills">
+        <div class="section-head"><h2>Skills</h2></div>
+        <div class="card">
+          <h3>Tools &amp; Technologies</h3>
+          <div class="chips" style="margin:10px 0 20px"><span class="chip">Excel</span><span class="chip">Python</span><span class="chip">Tableau</span><span class="chip">Power BI</span><span class="chip">Canva</span></div>
+          <h3>Professional Skills</h3>
+          <div class="chips" style="margin-top:10px"><span class="chip">Relationship Building</span><span class="chip">Problem Solving</span><span class="chip">Leadership</span><span class="chip">Negotiation</span><span class="chip">Persuasive Communication</span></div>
+        </div>
+      </section>
 
-<section id="skills">
-  <h2>My Skills</h2>
-  <div class="card">
-    <p>• HTML</p>
-    <p>• CSS</p>
-    <p>• Communication</p>
-    <p>• Teamwork</p>
-    <p>• Problem Solving</p>
-  </div>
-</section>
+      <section id="experience">
+        <div class="section-head"><h2>Experience</h2></div>
+        <div class="timeline">
+          <article class="card">
+            <h3>Rural Agriculture Work Experience (RAWE)</h3>
+            <p class="meta">Saharanpur, Uttar Pradesh · November 2024</p>
+            <ul><li>Surveyed 80+ farmers on buying habits for seeds, fertilizers and pesticides; identified price and availability as key decision factors.</li><li>Educated farmers on improved agricultural practices through direct communication.</li></ul>
+          </article>
+          <article class="card">
+            <h3>Industrial Visit — B.D. Agro Foods</h3>
+            <p class="meta">Integrated Cold Chain Unit, Kapurthala, Punjab · August 2026</p>
+            <p>Observed end-to-end cold chain operations, including procurement, grading, processing, freezing, storage and dispatch of fruits and vegetables.</p>
+          </article>
+        </div>
+      </section>
 
-<section id="education">
-  <h2>Education</h2>
-  <div class="card">
-    <h3>Your Degree / Course</h3>
-    <p>Your College Name</p>
-    <p>Passing Year: 20XX</p>
-  </div>
-</section>
+      <section id="projects">
+        <div class="section-head"><h2>Featured Project</h2></div>
+        <article class="card project">
+          <h3>Bagichi: Unbrand to Brand</h3>
+          <p class="meta">Tea brand · Kangra, Himachal Pradesh · Ongoing</p>
+          <ul><li>Contributed to brand development and created customer-engagement content.</li><li>Tracked sales performance across promotions, marketing and sales activities.</li><li>Generated revenue of over ₹29,000, with the venture continuing to operate.</li></ul>
+        </article>
+      </section>
 
-<section id="projects">
-  <h2>My Projects</h2>
-  <div class="card">
-    <h3>My First Website</h3>
-    <p>A simple website created using HTML and CSS.</p>
-  </div>
-  <div class="card">
-    <h3>Portfolio Website</h3>
-    <p>My personal portfolio to showcase my skills and work.</p>
-  </div>
-</section>
+      <section id="achievements">
+        <div class="section-head"><h2>Achievements &amp; Certifications</h2></div>
+        <div class="grid">
+          <article class="card">
+            <h3>Management Mosaic 3.0</h3>
+            <p class="meta">MSB · September 2026</p>
+            <p>Secured 3rd position; reached Round 3 and explored real-world HR and organizational behavior challenges.</p>
+          </article>
+          <article class="card">
+            <h3>Certifications</h3>
+            <ul><li>Introduction to Artificial Intelligence — October 2026</li><li>Digital Marketing Foundations — November 2026</li><li>Management Mosaic 3.0, MSB — September 2026</li></ul>
+          </article>
+        </div>
+      </section>
 
-<section id="contact">
-  <h2>Contact Me</h2>
-  <div class="card">
-    <p>Email: yourmail@example.com</p>
-    <p>LinkedIn: Add your LinkedIn profile</p>
-    <p>GitHub: Add your GitHub profile</p>
-  </div>
-</section>
+      <section id="education">
+        <div class="section-head"><h2>Education</h2></div>
+        <div class="timeline">
+          <article class="card"><h3>MBA</h3><p class="meta">Lovely Professional University · Currently pursuing · Expected 2028</p></article>
+          <article class="card"><h3>B.Sc. Agriculture (Honours)</h3><p class="meta">Maa Shakumbhari University · 2021–2025</p><p>CGPA: 8.33</p></article>
+          <article class="card"><h3>Senior Secondary (Class 12)</h3><p class="meta">Gurukul Gyan Ganga International School · 2020–2021</p><p>86%</p></article>
+        </div>
+      </section>
 
-<footer>
-  <p>©️ 2026 Your Name | My Portfolio</p>
-</footer>
-
+      <section id="contact">
+        <div class="section-head"><h2>Contact</h2></div>
+        <div class="card contact-card">
+          <p><strong>Location:</strong> Saharanpur, Uttar Pradesh</p>
+          <p><strong>Email:</strong> <a href="mailto:siddharthchoudhary247@gmail.com">siddharthchoudhary247@gmail.com</a></p>
+          <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/siddharth-choudhary-19645442a" target="_blank" rel="noopener">View profile ↗</a></p>
+          <p><strong>GitHub:</strong> <a href="https://github.com/siddharthhch" target="_blank" rel="noopener">github.com/siddharthhch ↗</a></p>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer>© 2026 Siddharth Choudhary · Portfolio CV</footer>
 </body>
-</html> 
+</html>
